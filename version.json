@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.3.4",
+  "versionCode": 27,
+  "versionName": "2.4.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Card Audio Surah Ini dibuat lebih lega: jarak button Pengaturan Baca ke card, padding card, dan jarak teks ke button unduh diperlebar."
+  "notes": "Tanya AI: fitur terpisah unduh modul sekali, chat khusus tanpa bottom nav, harness baca konten NurQalam, kartu referensi ayat, tombol navigasi fitur, saran pertanyaan. Sheet swipe close interaktif kembali. Tafsir line height enak dibaca, font Amiri Quran glyph Arab tidak kotak lagi."
 }
