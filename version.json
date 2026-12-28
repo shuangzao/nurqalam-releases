@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.2.1",
+  "versionCode": 22,
+  "versionName": "2.3.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Progres unduhan persen+MB real status selesai/gagal jelas, ikon fitur diam tidak kepotong, Ramadhan otomatis kalender (fitur hilang di luar Ramadhan, uji coba hanya tes), Pengaturan lengkap di Lainnya, 49 ikon unik tiap fitur & panduan."
+  "notes": "Countdown Ramadhan di beranda (muncul 1 bulan sebelum, hilang saat Ramadhan), player ayat sticky, radio murottal notifikasi, panduan interaktif, kuis Duolingo, hadits lengkap share gambar, unduh audio stop/lanjut, adzan picker Opus + adzan Subuh terpisah, halaman developer Nezha Valkyrie Soft."
 }
