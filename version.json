@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.4.4",
+  "versionCode": 32,
+  "versionName": "2.4.5",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Highlight sitasi QS/HR pill emas, line height Arab tidak renggang, card referensi ringkas collapsible, whitespace chat kecil, suggestion selalu ada."
+  "notes": "Warna card chat matching dark netral, riwayat chat tidak hilang, blockquote premium, sitasi sebaris teks, suggestion satu bar pendalaman selalu terisi, avatar Nura baru crop lingkaran, line height Arab dan seluruh aplikasi compact."
 }
