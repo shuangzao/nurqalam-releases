@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.4.8",
+  "versionCode": 36,
+  "versionName": "2.5.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Tombol menu AI inline sebaris teks, suggestion rapat di atas input, space paragraf compact, animasi hapus card FLIP."
+  "notes": "Konten lengkap: 129 doa per kategori, 35 panduan diperkaya, 139 kuis, 250 nama bayi. Kalkulator zakat baru, widget Android, navigasi back rapi, halaman developer baru."
 }
