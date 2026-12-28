@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.4.2",
+  "versionCode": 30,
+  "versionName": "2.4.3",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Tanya Nura: markdown renderer canggih, jawaban natural, chat full-width, kartu referensi baru, sitasi QS/HR bisa diklik ke ayat/hadits ter-highlight, perintah buka fitur langsung terbuka, avatar GIF Nura idle/mikir/bingung/senang, respons kilat cache hemat token, crash diperbaiki."
+  "notes": "Kalender: tanggal aktif lingkaran rapi, animasi klik halus, transisi card detail tanggal smooth. Plus Tanya Nura markdown canggih, sitasi QS/HR klik, GIF avatar, cache kilat."
 }
