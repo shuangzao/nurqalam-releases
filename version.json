@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.3.2",
+  "versionCode": 25,
+  "versionName": "2.3.3",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Preview adzan premium Spotify, gambar share hadits auto-fit, pencarian hadits anti-lag, tombol detail panduan rapi, segmented sliding, bookmark preview ayat, buka surah anti-lag, hadits pilihan singkat + detail shared element, tracker sholat interaktif, Asmaul Husna offline, spacing kartu, icon 3D transparan tanpa background, countdown buka puasa + alarm sahur redesign, tafsir per ayat, divider ornamen, foto Hendry fokus wajah, progres unduh desimal 0,9%, pengaturan baca global font/tajwid/latin/arti, dzikir warna progres + animasi target, player ayat hanya muncul saat play + Putar Semua Ayat, badge ayat ornamen rosette."
+  "notes": "Icon 3D dinormalisasi sama besar rapih transparan, icon Lanjut Baca besar jelas, pengaturan baca pakai slider label kelihatan sheet bisa scroll, tafsir halaman baru shared element spacing lega, crash dzikir target tercapai diperbaiki, warna progres Ramadhan dan titik tracker nyambung background emerald, teks segmented aktif kelihatan, player ayat sembunyi total sebelum diputar, countdown buka puasa simple satu angka besar, divider panduan tidak mepet, teks tombol center vertikal, border atas sheet gaya Threads, hadits pilihan buku lipatan Islami."
 }
