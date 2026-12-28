@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.4.7",
+  "versionCode": 35,
+  "versionName": "2.4.8",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Sitasi QS/HR benar inline sebaris di akhir kutipan, tidak lagi block di baris sendiri."
+  "notes": "Tombol menu AI inline sebaris teks, suggestion rapat di atas input, space paragraf compact, animasi hapus card FLIP."
 }
