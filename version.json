@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.3.0",
+  "versionCode": 23,
+  "versionName": "2.3.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Countdown Ramadhan di beranda (muncul 1 bulan sebelum, hilang saat Ramadhan), player ayat sticky, radio murottal notifikasi, panduan interaktif, kuis Duolingo, hadits lengkap share gambar, unduh audio stop/lanjut, adzan picker Opus + adzan Subuh terpisah, halaman developer Nezha Valkyrie Soft."
+  "notes": "Sheet adzan bisa scroll + icon check, kuis ABC center, hadits offline diperbaiki, Qadha premium, hasil kalkulator animasi, checklist Haji/Umrah, murottal anti loncat ayat + unduh audio surah, kalender Hijriah Umalqura interaktif, preview adzan player Spotify, pengaturan offline progres selalu tampil, panduan akordeon fokus + detail shared element + konten JSON."
 }
