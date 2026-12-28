@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.4.5",
+  "versionCode": 33,
+  "versionName": "2.4.6",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Warna card chat matching dark netral, riwayat chat tidak hilang, blockquote premium, sitasi sebaris teks, suggestion satu bar pendalaman selalu terisi, avatar Nura baru crop lingkaran, line height Arab dan seluruh aplikasi compact."
+  "notes": "Bar blockquote utuh tidak putus per baris, list ul/ol rapi hanging indent dan nomor urut, markdown paragraf dinormalisasi compact, line height chat lebih rapat."
 }
