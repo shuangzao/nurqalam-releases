@@ -1,2 +1,2 @@
 # NurQalam Releases
-APK: nurqalam.apk
+APK rilis NurQalam + version.json untuk auto-update dalam aplikasi.

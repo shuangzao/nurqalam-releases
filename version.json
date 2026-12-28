@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
+  "versionCode": 18,
+  "versionName": "2.1.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Ramadhan dipecah 5 layar: Puasa, Tarawih, Khatam, Sedekah, Amal. Semua input komponen custom gaya Threads, indikator bottom nav garis emas tipis."
+  "notes": "Lock Ramadhan otomatis bulan puasa (uji coba aktif), Qur'an offline, murottal per ayat auto-pindah, ikon unik tiap fitur, ornamen Ramadhan, toast/dialog animasi Threads."
 }
