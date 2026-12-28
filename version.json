@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.4.6",
+  "versionCode": 34,
+  "versionName": "2.4.7",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Bar blockquote utuh tidak putus per baris, list ul/ol rapi hanging indent dan nomor urut, markdown paragraf dinormalisasi compact, line height chat lebih rapat."
+  "notes": "Sitasi QS/HR benar inline sebaris di akhir kutipan, tidak lagi block di baris sendiri."
 }
