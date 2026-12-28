@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.1.0",
+  "versionCode": 21,
+  "versionName": "2.2.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Lock Ramadhan otomatis bulan puasa (uji coba aktif), Qur'an offline, murottal per ayat auto-pindah, ikon unik tiap fitur, ornamen Ramadhan, toast/dialog animasi Threads."
+  "notes": "Progres unduhan persen+MB real status selesai/gagal jelas, ikon fitur diam tidak kepotong, Ramadhan otomatis kalender (fitur hilang di luar Ramadhan, uji coba hanya tes), Pengaturan lengkap di Lainnya, 49 ikon unik tiap fitur & panduan."
 }
