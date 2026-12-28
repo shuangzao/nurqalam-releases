@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.4.1",
+  "versionCode": 29,
+  "versionName": "2.4.2",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Chat AI stabil tidak gerak-gerak, chip aksi membungkus rapi, kartu saran grid icon badge, chip saran horizontal sparkles, action row copy bookmark speaker regenerate, pengaturan chat gaya bahasa dalil riwayat suara ukuran teks."
+  "notes": "Tanya Nura: markdown renderer canggih, jawaban natural, chat full-width, kartu referensi baru, sitasi QS/HR bisa diklik ke ayat/hadits ter-highlight, perintah buka fitur langsung terbuka, avatar GIF Nura idle/mikir/bingung/senang, respons kilat cache hemat token, crash diperbaiki."
 }
