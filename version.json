@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.4.0",
+  "versionCode": 28,
+  "versionName": "2.4.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Tanya AI: fitur terpisah unduh modul sekali, chat khusus tanpa bottom nav, harness baca konten NurQalam, kartu referensi ayat, tombol navigasi fitur, saran pertanyaan. Sheet swipe close interaktif kembali. Tafsir line height enak dibaca, font Amiri Quran glyph Arab tidak kotak lagi."
+  "notes": "Chat AI stabil tidak gerak-gerak, chip aksi membungkus rapi, kartu saran grid icon badge, chip saran horizontal sparkles, action row copy bookmark speaker regenerate, pengaturan chat gaya bahasa dalil riwayat suara ukuran teks."
 }
