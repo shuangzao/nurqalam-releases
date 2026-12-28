@@ -1,2 +1,2 @@
-# nurqalam-releases
-NurQalam APK releases
+# NurQalam Releases
+APK: nurqalam.apk
