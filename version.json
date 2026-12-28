@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "2.4.3",
+  "versionCode": 31,
+  "versionName": "2.4.4",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Kalender: tanggal aktif lingkaran rapi, animasi klik halus, transisi card detail tanggal smooth. Plus Tanya Nura markdown canggih, sitasi QS/HR klik, GIF avatar, cache kilat."
+  "notes": "Highlight sitasi QS/HR pill emas, line height Arab tidak renggang, card referensi ringkas collapsible, whitespace chat kecil, suggestion selalu ada."
 }
