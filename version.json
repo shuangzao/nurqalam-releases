@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "2.7.0",
+  "versionCode": 57,
+  "versionName": "2.7.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Siluet hitam ber-opacity seperti referensi, warna teal-emas glassmorphism di seluruh app, kompas/Qur'an/Ramadhan/player mengikuti referensi, akses cepat 8 menu 4x2."
+  "notes": "Rombak UI halaman selain Home mengikuti referensi: scene Ka'bah/masjid realistis di belakang judul dengan gradient blend, kartu kaca glassmorphism, menu Ramadhan lingkaran, player artwork scene + play emas."
 }
