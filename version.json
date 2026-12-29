@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "2.5.2",
+  "versionCode": 39,
+  "versionName": "2.5.3",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Loading Nura ring spinner mengelilingi avatar, player Radio Murottal full screen shared element, beranda cache-first instan dengan hero gurun 6 waktu transisi halus, toggle grid/list tersimpan di banyak fitur, 6 widget liquid glass compact, halaman surah compact ikon play/unduh ring/info di header, card netral Threads dark."
+  "notes": "Beranda redesign total: hero gurun 6 waktu rounded dengan pattern Islami halus, arc perjalanan matahari/bulan + titik waktu sholat, fase bulan Hijriah, glass timeline, tracker ringkas sholat/tilawah/dzikir, akses cepat tile, lanjut baca posisi nyata, ayat & doa hari ini, ring countdown Ramadhan."
 }
