@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "2.5.4",
+  "versionCode": 41,
+  "versionName": "2.5.5",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Beranda dirapikan: judul satu baris, arc tidak menabrak pill, timeline jadwal terbaca, tracker sejajar. Ikon karakter diganti chevron Lucide. Player radio besar: background baru, kontrol simetris berlabel, equalizer area sendiri, transisi mini ke besar smooth shared element."
+  "notes": "Murottal utuh per surah streaming tanpa cache otomatis: versi Anak (Minshawi Kids), Remaja (Fatih Seferagic full 114 surah), 30 Juz (Al-Afasy). Download Murottal Full offline per versi dengan notifikasi Chrome-like Pause/Lanjut/Batal dan resume. Nura menjawab topik Islam dari pengetahuannya sendiri dan menolak sopan topik di luar agama. Grid masonry staggered dengan preview fade, detail halaman baru shared element untuk doa/hadits/panduan/nama/Asmaul Husna/bookmark, animasi hanya item yang berubah."
 }
