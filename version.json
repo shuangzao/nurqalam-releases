@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "2.6.9",
+  "versionCode": 56,
+  "versionName": "2.7.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Siluet masjid realistis dari foto (awan, mist, jendela menyala, glow horizon) menggantikan siluet vektor flat di hero dan kartu countdown."
+  "notes": "Siluet hitam ber-opacity seperti referensi, warna teal-emas glassmorphism di seluruh app, kompas/Qur'an/Ramadhan/player mengikuti referensi, akses cepat 8 menu 4x2."
 }
