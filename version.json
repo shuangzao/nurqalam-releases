@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "2.5.8",
+  "versionCode": 45,
+  "versionName": "2.5.9",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Perbaikan blank saat buka (HomeFragment kini ditambah di frame pertama + splash logo), force close menu Lainnya/bottom nav (guard transaksi fragment, cache tab stale, restore rotasi), arc hero di atas veil lebih terang, hero tidak terpotong teks besar, guard MediaPlayer radio. Belum teruji di HP Dadan."
+  "notes": "Perbaikan force close saat buka: guard startup, splash aman, render jadwal tidak menjatuhkan app. Sentry laporan crash terpasang. Microsoft Clarity masking ketat, input dan chat pribadi tidak terekam."
 }
