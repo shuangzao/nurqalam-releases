@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "2.5.3",
+  "versionCode": 40,
+  "versionName": "2.5.4",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Beranda redesign total: hero gurun 6 waktu rounded dengan pattern Islami halus, arc perjalanan matahari/bulan + titik waktu sholat, fase bulan Hijriah, glass timeline, tracker ringkas sholat/tilawah/dzikir, akses cepat tile, lanjut baca posisi nyata, ayat & doa hari ini, ring countdown Ramadhan."
+  "notes": "Beranda dirapikan: judul satu baris, arc tidak menabrak pill, timeline jadwal terbaca, tracker sejajar. Ikon karakter diganti chevron Lucide. Player radio besar: background baru, kontrol simetris berlabel, equalizer area sendiri, transisi mini ke besar smooth shared element."
 }
