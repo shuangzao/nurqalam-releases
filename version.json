@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "2.6.0",
+  "versionCode": 47,
+  "versionName": "2.6.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Perbaikan crash bottom nav (child already has a parent) dan ANR: detach view fragment sebelum add ulang, debounce klik nav, prewarm tab, Sentry init paling awal + deteksi ANR, Clarity dilewati di HP low-RAM."
+  "notes": "Perbaikan bottom nav tidak pindah halaman (crash child already has a parent di tab Dzikir) dan popup pembaruan tidak muncul: cek update saat app kembali ke depan, retry, anti-cache."
 }
