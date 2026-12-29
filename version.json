@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "2.5.7",
+  "versionCode": 44,
+  "versionName": "2.5.8",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Migrasi semua UI ke XML 342 layout, hero layer teks paling atas kontras tinggi arc glow, beranda anti blank, play lingkaran responsive, card download compact, Nura jelaskan Nezha Valkyrie Soft + tim. Murottal Opus R2 belum: Cloudflare scope 403, paket Opus 289 file siap upload, streaming MP3 teruji tetap jalan."
+  "notes": "Perbaikan blank saat buka (HomeFragment kini ditambah di frame pertama + splash logo), force close menu Lainnya/bottom nav (guard transaksi fragment, cache tab stale, restore rotasi), arc hero di atas veil lebih terang, hero tidak terpotong teks besar, guard MediaPlayer radio. Belum teruji di HP Dadan."
 }
