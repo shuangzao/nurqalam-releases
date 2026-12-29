@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "2.6.2",
+  "versionCode": 49,
+  "versionName": "2.6.3",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Rollback ke versi stabil sebelum migrasi XML (basis v2.5.6) dengan design beranda XML, Sentry, dan popup pembaruan. Bottom nav dan menu kembali normal, beranda tidak blank saat dibuka."
+  "notes": "Perbaikan beranda: kartu hero tidak lagi memanjang, arc perjalanan matahari rapi dan titik waktu sholat tidak kepotong, garis putih saat jadwal hari ini selesai dihilangkan."
 }
