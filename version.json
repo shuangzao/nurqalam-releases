@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "2.5.0",
+  "versionCode": 37,
+  "versionName": "2.5.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Konten lengkap: 129 doa per kategori, 35 panduan diperkaya, 139 kuis, 250 nama bayi. Kalkulator zakat baru, widget Android, navigasi back rapi, halaman developer baru."
+  "notes": "Typography konten ringkas tanpa strip kuning, widget liquid glass 3 ukuran, optimasi lag doa/hadits/Qur'an, koneksi Nura lebih tangguh, pengaturan visual Arab global tombol Aa di header semua fitur."
 }
