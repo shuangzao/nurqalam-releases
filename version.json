@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.6.8",
+  "versionCode": 55,
+  "versionName": "2.6.9",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Siluet skyline masjid di hero dan kartu countdown, arc emas diteruskan ke tepi, titik waktu mengikuti lengkung arc, ring emas waktu berikutnya, bintang sparkle dan ornamen detail referensi."
+  "notes": "Siluet masjid realistis dari foto (awan, mist, jendela menyala, glow horizon) menggantikan siluet vektor flat di hero dan kartu countdown."
 }
