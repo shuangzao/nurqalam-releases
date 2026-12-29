@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "2.6.4",
+  "versionCode": 51,
+  "versionName": "2.6.5",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Player murottal redesign total ala Spotify: artwork kotak besar, judul kiri, seek tipis, kontrol flat dan play lingkaran putih. Versi Murottal kini ringkas satu baris, pilihan qari dan download pindah ke sheet interaktif."
+  "notes": "Hero masjid gold navy: arc turun, card jadwal di ujung arc, gambar masjid variasi subuh pagi siang ashar maghrib isya. Perbaikan crash RadioService."
 }
