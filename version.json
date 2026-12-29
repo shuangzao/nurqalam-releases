@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "2.6.3",
+  "versionCode": 50,
+  "versionName": "2.6.4",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Perbaikan beranda: kartu hero tidak lagi memanjang, arc perjalanan matahari rapi dan titik waktu sholat tidak kepotong, garis putih saat jadwal hari ini selesai dihilangkan."
+  "notes": "Player murottal redesign total ala Spotify: artwork kotak besar, judul kiri, seek tipis, kontrol flat dan play lingkaran putih. Versi Murottal kini ringkas satu baris, pilihan qari dan download pindah ke sheet interaktif."
 }
