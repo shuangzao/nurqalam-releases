@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "2.6.5",
+  "versionCode": 52,
+  "versionName": "2.6.6",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Hero masjid gold navy: arc turun, card jadwal di ujung arc, gambar masjid variasi subuh pagi siang ashar maghrib isya. Perbaikan crash RadioService."
+  "notes": "UI beranda persis referensi: warna gold navy, hero masjid full-bleed arc emas, kartu countdown, tracker dan akses cepat ikon PNG transparan baru."
 }
