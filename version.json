@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "2.5.1",
+  "versionCode": 38,
+  "versionName": "2.5.2",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Typography konten ringkas tanpa strip kuning, widget liquid glass 3 ukuran, optimasi lag doa/hadits/Qur'an, koneksi Nura lebih tangguh, pengaturan visual Arab global tombol Aa di header semua fitur."
+  "notes": "Loading Nura ring spinner mengelilingi avatar, player Radio Murottal full screen shared element, beranda cache-first instan dengan hero gurun 6 waktu transisi halus, toggle grid/list tersimpan di banyak fitur, 6 widget liquid glass compact, halaman surah compact ikon play/unduh ring/info di header, card netral Threads dark."
 }
