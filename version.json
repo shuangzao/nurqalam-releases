@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "2.6.7",
+  "versionCode": 54,
+  "versionName": "2.6.8",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "UI beranda pixel-perfect referensi: scene masjid full-top di belakang header, arc emas dangkal, ukuran header/hero/kartu/bottom nav disamakan proporsi referensi."
+  "notes": "Siluet skyline masjid di hero dan kartu countdown, arc emas diteruskan ke tepi, titik waktu mengikuti lengkung arc, ring emas waktu berikutnya, bintang sparkle dan ornamen detail referensi."
 }
