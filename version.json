@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "2.8.3",
-  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.3.apk",
-  "notes": "Scene header lebih pendek proporsional, Dzikir bersih ring halus, spacing/safe-area rapi, hero pemandangan tampil, navbar transparan menyatu."
+  "versionCode": 64,
+  "versionName": "2.8.4",
+  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.4.apk",
+  "notes": "Stable release: bottom nav solid, navbar atas hero transparan, gradient blend hero tanpa patahan, jarak antar kartu lega, safe area header, backdrop player."
 }
