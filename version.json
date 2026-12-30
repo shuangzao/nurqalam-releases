@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "2.8.0",
+  "versionCode": 61,
+  "versionName": "2.8.1",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Redesign total bersih tanpa ornamen dan siluet. Tema warna bisa dipilih di Pengaturan: Zamrud, Malam Netral, Terang, Navy, Ungu Lembut, Cokelat Hangat. Perbaikan safe area, bleed-through halaman lama, bottom nav solid, segmented terbaca, header tidak nabrak status bar."
+  "notes": "Desain Threads dengan banyak pilihan color scheme di Pengaturan (Threads Hitam, Threads Putih, Zamrud, Malam Netral, Terang, Navy, Ungu Lembut, Cokelat Hangat). Gambar scene gradient blend di header dikembalikan dan menyatu ke scheme aktif."
 }
