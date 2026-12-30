@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "2.7.2",
+  "versionCode": 60,
+  "versionName": "2.8.0",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Scene full-bleed sampai tepi dan belakang status bar di semua halaman, siluet hitam opacity gradient blend, ornamen arabesque pinggiran kartu, Home teal tanpa pola bintang, countdown blend, Kalender Hijriah, Kalkulator Zakat tab 3D, Tentang Surah, Radio Murottal, Al-Qur'an dan Dzikir mengikuti referensi."
+  "notes": "Redesign total bersih tanpa ornamen dan siluet. Tema warna bisa dipilih di Pengaturan: Zamrud, Malam Netral, Terang, Navy, Ungu Lembut, Cokelat Hangat. Perbaikan safe area, bleed-through halaman lama, bottom nav solid, segmented terbaca, header tidak nabrak status bar."
 }
