@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "2.8.1",
+  "versionCode": 62,
+  "versionName": "2.8.2",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Desain Threads dengan banyak pilihan color scheme di Pengaturan (Threads Hitam, Threads Putih, Zamrud, Malam Netral, Terang, Navy, Ungu Lembut, Cokelat Hangat). Gambar scene gradient blend di header dikembalikan dan menyatu ke scheme aktif."
+  "notes": "Semua surface, border, dan detail kecil mengikuti color scheme aktif. Gambar hero/scene gradient blend lebih jelas dengan aset kualitas tinggi. Spacing antar kartu lebih lega dan header surah rapi."
 }
