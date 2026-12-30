@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "2.8.7",
-  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.7.apk",
-  "notes": "Stable release: blend scene header semua halaman tanpa patahan, mini player dan tombol quiz utuh di atas bottom nav, layout Hadits masonry, back bar paling atas."
+  "versionCode": 68,
+  "versionName": "2.8.8",
+  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.8.apk",
+  "notes": "Audit penuh rilis: label KEMBALI tidak kepotong, mini player tidak menimpa kartu, player per ayat reserve space, guard RadioService, bottom nav mengikuti halaman teratas."
 }
