@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "2.8.2",
-  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Semua surface, border, dan detail kecil mengikuti color scheme aktif. Gambar hero/scene gradient blend lebih jelas dengan aset kualitas tinggi. Spacing antar kartu lebih lega dan header surah rapi."
+  "versionCode": 63,
+  "versionName": "2.8.3",
+  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.3.apk",
+  "notes": "Scene header lebih pendek proporsional, Dzikir bersih ring halus, spacing/safe-area rapi, hero pemandangan tampil, navbar transparan menyatu."
 }
