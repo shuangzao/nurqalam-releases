@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "2.8.6",
-  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.6.apk",
-  "notes": "Stable release: judul header utuh tidak kepotong, blend hero diperpanjang tanpa patahan warna."
+  "versionCode": 67,
+  "versionName": "2.8.7",
+  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.7.apk",
+  "notes": "Stable release: blend scene header semua halaman tanpa patahan, mini player dan tombol quiz utuh di atas bottom nav, layout Hadits masonry, back bar paling atas."
 }
