@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "2.8.5",
-  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.5.apk",
-  "notes": "Stable release: header scene lebih pendek, jarak kartu lega, pill lokasi/Hijriah muat, blend hero diperbesar, navbar atas transparan menyatu, bottom nav baru animated ala Threads."
+  "versionCode": 66,
+  "versionName": "2.8.6",
+  "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam-v2.8.6.apk",
+  "notes": "Stable release: judul header utuh tidak kepotong, blend hero diperpanjang tanpa patahan warna."
 }
