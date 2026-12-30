@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "2.7.1",
+  "versionCode": 58,
+  "versionName": "2.7.2",
   "apkUrl": "https://raw.githubusercontent.com/shuangzao/nurqalam-releases/main/nurqalam.apk",
-  "notes": "Rombak UI halaman selain Home mengikuti referensi: scene Ka'bah/masjid realistis di belakang judul dengan gradient blend, kartu kaca glassmorphism, menu Ramadhan lingkaran, player artwork scene + play emas."
+  "notes": "Scene full-bleed sampai tepi dan belakang status bar di semua halaman, siluet hitam opacity gradient blend, ornamen arabesque pinggiran kartu, Home teal tanpa pola bintang, countdown blend, Kalender Hijriah, Kalkulator Zakat tab 3D, Tentang Surah, Radio Murottal, Al-Qur'an dan Dzikir mengikuti referensi."
 }
